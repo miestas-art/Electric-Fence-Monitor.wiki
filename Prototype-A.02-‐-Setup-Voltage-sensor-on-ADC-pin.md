@@ -1,0 +1,1 @@
+Initial test setup will use AA battery (1.5V).
