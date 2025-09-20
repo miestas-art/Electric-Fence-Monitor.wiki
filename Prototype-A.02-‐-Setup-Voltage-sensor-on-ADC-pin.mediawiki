@@ -11,3 +11,8 @@ Add sensor to Prototype-A.yaml:
     attenuation: 11db
     update_interval: 5s  # Reads the sensor every 5 seconds
 
+Result:
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b6017aa8-9665-4efb-be68-ee5516f02b52" />
+
+<img width="542" height="416" alt="image" src="https://github.com/user-attachments/assets/9ce79bf2-5260-4fe4-8c78-5b95ebe11351" />
+
