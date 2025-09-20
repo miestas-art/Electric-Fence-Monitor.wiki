@@ -13,10 +13,10 @@
 
 # Setup new device Prototype A
 
-In the ESPHome dashboard, click +NEW DEVICE
-ESPHome asks for local WiFi credentials, name for device, creates basic configuration and loads to device. Once complete, device can be connected via WiFi. Further updates are done over the air (OTA). 
-Configure basic built-in sensors (WiFi strenght, internal temperature):
-<img width="500" alt="prototype-a.yaml" src="https://github.com/user-attachments/assets/5631d059-023a-4d52-a898-7e3a4173bc74" />
+* In the ES PHome dashboard, click +NEW DEVICE
+* ESPHome asks for local WiFi credentials, name for device, creates basic configuration and loads to device. Once complete, device can be connected via WiFi. Further updates are done over the air (OTA). 
+* Configure basic built-in sensors (WiFi strenght, internal temperature):
+<img width="500" alt="prototype-a.yaml" src="https://github.com/user-attachments/assets/5631d059-023a-4d52-a898-7e3a4173bc74" />``
 <img width="250" alt="sensors reported in HAOS" src="https://github.com/user-attachments/assets/69781125-8f2a-4fcb-b01c-57c45b30feed" />
 
 
