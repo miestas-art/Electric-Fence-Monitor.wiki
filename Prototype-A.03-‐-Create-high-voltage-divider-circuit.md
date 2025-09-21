@@ -1,2 +1,6 @@
 # Diagram of sensor
 <img width="800" alt="HV sensor" src="https://github.com/user-attachments/assets/21f1a940-b849-4d74-b184-92f7e6a35ec3" />
+
+* The TVS diode direction is important - the striped side (cathode) should be connected to the ESP32 ADC pin, and the non-striped side (anode) should be connected to ground. This orientation ensures it will "clamp" any positive voltage spikes above 3.3V, safely diverting them to the ground and protecting ESP32.
+
+* Placing the 1µF capacitor in parallel with the 40kΩ resistor chain will smooth out the voltage peaks and provide a more stable reading for the ESP32.
