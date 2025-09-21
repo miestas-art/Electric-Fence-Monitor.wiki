@@ -9,4 +9,6 @@
 
 * High voltage wire must be at least 2cm away from any sensor components, metal parts (except 200MΩ resistor to which it connects). 
 
-* Given fence voltage of 14.5 kV expected voltage on ADC pin is 2.9V
+* Given fence voltage of 14.5 kV expected voltage on ADC pin is 2.9V (and for 10kV - 2.0V, 5kV - 1.0V)
+<img width="500" alt="output voltage calculation" src="https://github.com/user-attachments/assets/0ea9e699-ad8e-427c-a5a2-9ed2edd5406f" />
+
