@@ -12,5 +12,5 @@
 * Given fence voltage of 14.5 kV expected voltage on ADC pin is 2.9V 
 <img width="500" alt="output voltage calculation" src="https://github.com/user-attachments/assets/0ea9e699-ad8e-427c-a5a2-9ed2edd5406f" />
 
-* For a fence of 10kV output will be 2.0V and for 5kV - 1.0V. To get better resolution for such lower voltage fences, it would be better to replace 40kΩ resistor with a higher resistance one. I.e. on a 5kV fence with 100kΩ resistor, this sensor would have nominal output voltage of 2.5V.
+* For a 10kV fence output will be 2.0V and for 5kV fence - 1.0V. To get better resolution for such lower voltage fences, it would be better to replace 40kΩ resistor with a higher resistance one. I.e. on a 5kV fence with 100kΩ resistor, this sensor would have nominal output voltage of 2.5V.
 
