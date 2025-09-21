@@ -7,4 +7,4 @@
 
 * Ground is a separate 2m or longer metal (galvanized or stainless steel) rod driven into the ground (at least 10m away from any other grounding system). It should not be a fence post.
 
-* High voltage wire must be at least 2cm away from any sensor components, apart 200MΩ resistor.
+* High voltage wire must be at least 2cm away from any sensor components, metal parts (except 200MΩ resistor to which it connects). 
