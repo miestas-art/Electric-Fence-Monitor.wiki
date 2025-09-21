@@ -12,5 +12,111 @@
 * Given fence voltage of 14.5 kV expected voltage on ADC pin is 2.9V (in perfect conditions)
 <img width="500" alt="output voltage calculation" src="https://github.com/user-attachments/assets/0ea9e699-ad8e-427c-a5a2-9ed2edd5406f" />
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/miest/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/miest/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:" ";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:186;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl64
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border:1.0pt solid #CCCCCC;}
+.xl65
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"0\.0";
+	text-align:right;
+	border:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl66
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"0\.0";
+	border:1.0pt solid #CCCCCC;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Fence   Voltage (kV) | Sensor Output Voltage (V)
+-- | --
+1,0 | 0,2
+2,0 | 0,4
+3,0 | 0,6
+4,0 | 0,8
+5,0 | 1,0
+6,0 | 1,2
+7,0 | 1,4
+8,0 | 1,6
+9,0 | 1,8
+10,0 | 2,0
+11,0 | 2,2
+12,0 | 2,4
+13,0 | 2,6
+14,0 | 2,8
+
+
+
+</body>
+
+</html>
+
+
 * For a 10kV fence output will be 2.0V and for 5kV fence - 1.0V. To get better resolution for such lower voltage fences, it would be better to replace 40kΩ resistor with a higher resistance one. I.e. on a 5kV fence with 100kΩ resistor, this sensor would have nominal output voltage of 2.5V.
 
