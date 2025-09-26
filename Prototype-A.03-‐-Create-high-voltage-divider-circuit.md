@@ -121,3 +121,12 @@ Fence   Voltage (kV) | Sensor Output Voltage (V)
 </body>
 
 </html>
+
+# Capacitor selection
+ESP32 will measure voltage every 5ms and select highest value in the 240 samples (1200ms) to report to the HA system once per 1.2s.
+* Smaller than 1uF capacitor is going to produce very inconsistent results, or sampling interval will need to be much higher (shorter than 5ms)
+* 1uF capacitor will discharge from 2.9V to 2.56V in 5ms, chance of capturing >88% of peak Voltage value within 1200ms will be 100%
+* 10uF capacitor will discharge from 2.9V to 2.56V in 49.9ms, chance of capturing >98% of peak Voltage value within 1200ms will be 100%
+* Higher than 10uF capacitor is posing risk of residual voltage build-up
+Hence it is best to use capacitor of 1-10uF. 
+It is sufficient to detect >88% of fence voltage, especially if it's measured over longer periods of time (minutes, hours), but it will work even for single pulse grounding event detection (note - due to imprecise pulse period of electric fence, it's possible to capture 2 pulses within 1200ms and if one of them is actual grounding event - it will be lost).  
