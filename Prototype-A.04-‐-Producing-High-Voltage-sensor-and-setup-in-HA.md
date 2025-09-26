@@ -5,7 +5,8 @@
 
 
 # Installing firmware via ESPHome
-
+Using ESPHome Device Builder update prototype-a.yaml adc sensor and Install firmware to ESP32 device.
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/d9a63e3b-c176-41d0-ae41-0f9223a03eb6" />
 
 # Setting up Home Assistant sensor and alerts automation
 
