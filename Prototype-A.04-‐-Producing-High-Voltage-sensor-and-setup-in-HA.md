@@ -11,6 +11,9 @@ Plenty of space left for other sensors and wiring to the prototype.
 # Installing firmware via ESPHome
 Using ESPHome Device Builder update prototype-a.yaml adc sensor and Install firmware to ESP32 device.
 <img width="450" alt="image" src="https://github.com/user-attachments/assets/d9a63e3b-c176-41d0-ae41-0f9223a03eb6" />
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/f9888b49-bbcd-462b-8e0d-a51678be95b9" />
+
+
 
 # Setting up Home Assistant sensor and alerts automation
 Create new Automation for ESP Input Voltage entity looking for state changes depending on the requirements. 
