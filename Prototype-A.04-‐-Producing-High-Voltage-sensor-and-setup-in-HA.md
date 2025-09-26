@@ -19,3 +19,5 @@ Using ESPHome Device Builder update prototype-a.yaml adc sensor and Install firm
 Create new Automation for ESP Input Voltage entity looking for state changes depending on the requirements. 
 
 For fence performance it is better to only alert if Voltage drops below set threshold (i.e. 7kV) for at least a minute. 
+
+For grounding events, each data point that is significantly lower, can be reported either as an alert or as a binary value in a separate chart.
