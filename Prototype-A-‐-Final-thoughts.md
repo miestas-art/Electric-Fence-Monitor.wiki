@@ -1,7 +1,7 @@
 # Prototype A testing 
 I have been testing Prototype A and it has worked flawlessly for a couple of months - no false alarms, I was instantly aware of both actual and simulated fence issues, partial and critical failures.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/096ef92f-2d18-4b66-87de-85a6dc4b2637" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/096ef92f-2d18-4b66-87de-85a6dc4b2637" />
 
 (note - regular "drops" in the chart are cause by maintenance router reboots, they don't trigger alerting)
 
