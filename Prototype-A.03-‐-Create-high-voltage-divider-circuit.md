@@ -1,10 +1,9 @@
 # Diagram of sensor
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/6080f0c7-0b8c-426e-a261-ab212af650cd" />
+![HV sensor](https://github.com/user-attachments/assets/6406ba6d-deb9-47cb-bfea-b99fb23b1ea1)
 
 
 * The TVS diode direction is important - the striped side (cathode) should be connected to the ESP32 ADC pin, and the non-striped side (anode) should be connected to ground. This orientation ensures it will "clamp" any positive voltage spikes above 3.3V, safely diverting them to the ground and protecting ESP32.
-
-* Placing the 1µF capacitor in parallel with the 40kΩ resistor chain will smooth out the voltage peaks and provide a more stable reading for the ESP32.
 
 * High voltage wire must be at least 2cm away from any sensor components, metal parts (except 200MΩ resistor to which it connects). 
 
@@ -121,15 +120,4 @@ Fence   Voltage (kV) | Sensor Output Voltage (V)
 </body>
 
 </html>
-
-# Capacitor selection
-Our Energizer is producing pulses every 1000-1100ms.
-ESP32 will measure voltage every 5ms and select highest value in the 240 samples (1200ms) to report to the HA system once per 1.2s.
-* Smaller than 1uF capacitor is going to produce very inconsistent results, or sampling interval will need to be much higher (shorter than 5ms)
-* 1uF capacitor will discharge from 2.9V to 2.56V in 5ms, chance of capturing >88% of peak Voltage value within 1200ms will be 100%
-* 10uF capacitor will discharge from 2.9V to 2.56V in 49.9ms, chance of capturing >98% of peak Voltage value within 1200ms will be 100%
-* Higher than 10uF capacitor is posing risk of residual voltage build-up
-
-Hence it is best to use capacitor of 1-10uF. 
-
-It is sufficient to detect >88% of fence voltage, especially if it's measured over longer periods of time (minutes, hours), but it will work even for single pulse grounding event detection (note - due to imprecise pulse period of electric fence, it's possible to capture 2 pulses within 1200ms and if one of them is actual grounding event - it will be lost).  
+ 
