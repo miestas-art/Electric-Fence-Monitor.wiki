@@ -11,13 +11,17 @@ Plenty of space left for other sensors and wiring to the prototype.
 # Installing firmware via ESPHome
 Using ESPHome Device Builder update prototype-a.yaml adc sensor and Install firmware to ESP32 device.
 This particular configuration asks ESP to read value as often as possible and select highest value. Since it will miss fence pulse most of the time it tries to read value, it will get near zero voltage (it will be near but not 0V, you need to find your own floor, in my case it was ~0.14V)
-<img width="184" height="194" alt="image" src="https://github.com/user-attachments/assets/2a51c139-0e8f-4795-b90a-93434b4f2a83" />
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2a51c139-0e8f-4795-b90a-93434b4f2a83" />
 
 Example ESP log:
-<img width="452" height="70" alt="image" src="https://github.com/user-attachments/assets/d22798a4-1bc7-48b8-b9bb-55a2fe2b7f2a" />
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d22798a4-1bc7-48b8-b9bb-55a2fe2b7f2a" />
 
 Example chart of values in HA:
-<img width="391" height="281" alt="image" src="https://github.com/user-attachments/assets/bdde6946-61b0-494e-abe5-9a135a23fbd5" />
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/bdde6946-61b0-494e-abe5-9a135a23fbd5" />
+
 
 Calibrate_linear is used to transform raw values to actual usable range. 
 I chose to set my normal fence Voltage (at the end of it, no grass load, ideal conditions) to 100%, voltage noise level (0.14V) to 0 %. 
