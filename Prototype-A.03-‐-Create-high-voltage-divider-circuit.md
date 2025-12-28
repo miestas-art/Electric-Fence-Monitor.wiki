@@ -13,6 +13,8 @@
 
 * This sensor should not be used for fences of more than 15kV unless resistors are adjusted accordingly.
 
+* Capacitor was planned but I was not able to get fast enough charge for it. Hence It was later removed from wiring and instead opted for very rapid sampling by ESP device itself to capture short Fence pulse.
+
 # Sensor voltage output depending on fence voltage
 
 
