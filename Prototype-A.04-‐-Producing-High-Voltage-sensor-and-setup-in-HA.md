@@ -10,14 +10,17 @@ Plenty of space left for other sensors and wiring to the prototype.
 
 # Installing firmware via ESPHome
 Using ESPHome Device Builder update prototype-a.yaml adc sensor and Install firmware to ESP32 device.
-<img width="450" alt="image" src="https://github.com/user-attachments/assets/d9a63e3b-c176-41d0-ae41-0f9223a03eb6" />
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/f9888b49-bbcd-462b-8e0d-a51678be95b9" />
+This particular configuration asks ESP to read value as often as possible and select highest value. Since it will miss fence pulse most of the time it tries to read value, it will get near zero voltage (it will be near but not 0V, you need to find your own floor, in my case it was ~0.14V)
+<img width="184" height="194" alt="image" src="https://github.com/user-attachments/assets/2a51c139-0e8f-4795-b90a-93434b4f2a83" />
 
+Example ESP log:
+<img width="452" height="70" alt="image" src="https://github.com/user-attachments/assets/d22798a4-1bc7-48b8-b9bb-55a2fe2b7f2a" />
 
+Example chart of values in HA:
+<img width="391" height="281" alt="image" src="https://github.com/user-attachments/assets/bdde6946-61b0-494e-abe5-9a135a23fbd5" />
 
-# Setting up Home Assistant sensor and alerts automation
-Create new Automation for ESP Input Voltage entity looking for state changes depending on the requirements. 
+Calibrate_linear is used to transform raw values to actual usable range. 
+I chose to set my normal fence Voltage (at the end of it, no grass load, ideal conditions) to 100%, voltage noise level (0.14V) to 0 %. 
 
-For fence performance it is better to only alert if Voltage drops below set threshold (i.e. 7kV) for at least a minute. 
+Notice that my voltage at the end of fence is way lower than I anticipated. Which is not bad, but attenuation can be tweaked voltage becomes too low to measure and work with. Alternatively, low voltage side resistors can be adjusted.
 
-For grounding events, each data point of significantly lower Voltage (i.e. <5kV), can be reported either as an alert or as a binary value in a separate chart.
