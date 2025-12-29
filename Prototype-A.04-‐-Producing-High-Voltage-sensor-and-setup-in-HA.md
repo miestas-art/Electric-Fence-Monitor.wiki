@@ -6,6 +6,8 @@ Plenty of space left for other sensors and wiring to the prototype.
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/a209106a-1e79-4553-9aac-be9570821da3" />
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/d33f44b7-4e52-4fba-9072-9b72e1af48c2" />
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/7ff16819-cb00-4bb9-b146-3dc6b7dc4ee7" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/af21fd35-edec-41ec-af97-3675ad0ddd82" />
+
 
 
 # Installing firmware via ESPHome
